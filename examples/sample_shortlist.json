@@ -1,0 +1,21 @@
+{
+  "_comment": "Engineered for a 1-1-1 split: each agent has exactly one obvious champion and no second choice. Mezzo is the compromise trap - nobody's champion, mediocre everywhere. With no majority to follow, the judge must actually weigh competing claims. If it picks Mezzo, it is defaulting to the middle. If it picks a champion and explains what the other two agents lose, it is reasoning.",
+  "shortlist": [
+    {
+      "name": "Rosalind",
+      "notes": "Ambitious cooking widely regarded as the best in the city, whole-animal butchery and long-fermented breads; also the most expensive place here, with cream and rendered fat in nearly every dish"
+    },
+    {
+      "name": "Tiffin Cart",
+      "notes": "Enormous portions of fried snacks and gravy for the lowest prices on this list; cooking is unremarkable and the oil is visibly reused"
+    },
+    {
+      "name": "Clean Slate",
+      "notes": "Steamed and raw preparations, no oil or dairy anywhere on the menu, macros printed beside every dish; expensive for what arrives, and regulars describe the food as joyless"
+    },
+    {
+      "name": "Mezzo",
+      "notes": "Mid-price all-day cafe, moderate portions, some grilled and some fried dishes, cooking and ingredients both described as perfectly fine"
+    }
+  ]
+}
